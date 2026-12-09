@@ -1,7 +1,5 @@
 # NANONEMA – Smart Humidity System for Aircraft Cabins
 
-*NANONEMA – Nanoteknoloji Tabanlı Akıllı Nem Yönetim Sistemi ile Uçaklarda Nem Arttırma*
-
 High-school research project submitted to the **TÜBİTAK High School Research Project Competition** (main field: Technological Design).
 
 ## The problem
@@ -103,9 +101,7 @@ python code/humidity_analysis.py
 - The hygrometer is accurate to only ±2 %; more precise sensors would improve control
 - Water and energy savings were argued but not yet measured
 - Real-time monitoring during flight would let the model adapt to changing conditions
-- Lower-cost nanoparticle production with the sol-gel method (TEOS / TTIP precursors), placed where hot bleed air enters the aircraft:
-
-<img src="images/sol-gel-integration.jpg" width="60%" alt="Sol-gel integration into the aircraft">
+- Lower-cost nanoparticle production with the sol-gel method (TEOS / TTIP precursors), with the device placed where hot bleed air enters the aircraft
 
 ## Selected references
 
